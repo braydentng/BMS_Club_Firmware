@@ -1,0 +1,40 @@
+!SESSION 2026-11-21 16:06:06.344 -----------------------------------------------
+eclipse.buildId=Version 2.2.0
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_CA
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -import C:/Users/Brayd/Bionx/EE-Battery-Firmware -build STM_Configs/Debug
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data C:/Users/Brayd/Bionx/EE-Battery-Firmware/Tests/ide-review-workspace -import C:/Users/Brayd/Bionx/EE-Battery-Firmware -build STM_Configs/Debug
+
+!ENTRY org.eclipse.osgi 4 0 2026-11-21 16:06:31.557
+!MESSAGE Application error
+!STACK 1
+org.eclipse.core.runtime.CoreException: No file system is defined for scheme: C
+	at org.eclipse.core.internal.filesystem.Policy.error(Policy.java:32)
+	at org.eclipse.core.internal.filesystem.Policy.error(Policy.java:27)
+	at org.eclipse.core.internal.filesystem.InternalFileSystemCore.getFileSystem(InternalFileSystemCore.java:80)
+	at org.eclipse.core.internal.filesystem.InternalFileSystemCore.getStore(InternalFileSystemCore.java:131)
+	at org.eclipse.core.filesystem.EFS.getStore(EFS.java:479)
+	at org.eclipse.cdt.managedbuilder.internal.core.HeadlessBuilder.importProject(HeadlessBuilder.java:377)
+	at org.eclipse.cdt.managedbuilder.internal.core.HeadlessBuilder.start(HeadlessBuilder.java:648)
+	at org.eclipse.cdt.managedbuilder.internal.headlessbuilderapp.HeadlessBuilderWrapper.start(HeadlessBuilderWrapper.java:131)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:615)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:563)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1415)
+!SESSION 2026-11-21 16:07:08.510 -----------------------------------------------
+eclipse.buildId=Version 2.2.0
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_CA
+Framework arguments:  -application org.eclipse.cdt.managedbuilder.core.headlessbuild -import file:///C:/Users/Brayd/Bionx/EE-Battery-Firmware -build STM_Configs/Debug
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -application org.eclipse.cdt.managedbuilder.core.headlessbuild -data C:/Users/Brayd/Bionx/EE-Battery-Firmware/Tests/ide-review-workspace -import file:///C:/Users/Brayd/Bionx/EE-Battery-Firmware -build STM_Configs/Debug
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-11-21 16:08:06.483
+!MESSAGE Indexed 'STM_Configs' (36 sources, 139 headers) in 9.91 sec: 12,574 declarations; 60,836 references; 3 unresolved inclusions; 26 syntax errors; 169 unresolved names (0.23%)
